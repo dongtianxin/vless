@@ -1,352 +1,352 @@
 [
   {
-    "colo": "IAD",
-    "ip": "162.159.243.48",
-    "latency": 76,
+    "colo": "SJC",
+    "ip": "172.67.158.90",
+    "latency": 55,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-19 23:26:56"
+    "time": "2026-12-20 02:48:46"
   },
   {
-    "colo": "IAD",
+    "colo": "SJC",
+    "ip": "190.93.247.164",
+    "latency": 55,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.16.0.141",
+    "latency": 58,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "162.159.195.99",
+    "latency": 59,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "162.159.243.141",
+    "latency": 59,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "188.114.99.237",
+    "latency": 59,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.26.4.151",
+    "latency": 60,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.20.29.63",
+    "latency": 60,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.66.147.159",
+    "latency": 60,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.67.138.102",
+    "latency": 60,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.27.196.192",
+    "latency": 60,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.16.147.20",
+    "latency": 60,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.67.158.155",
+    "latency": 60,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.64.146.49",
+    "latency": 61,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.16.148.82",
+    "latency": 61,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.67.158.40",
+    "latency": 61,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.17.121.252",
+    "latency": 61,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.16.0.151",
+    "latency": 61,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.67.158.237",
+    "latency": 62,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "188.114.97.209",
+    "latency": 62,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.20.29.83",
+    "latency": 62,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.16.147.72",
+    "latency": 62,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "162.159.46.50",
+    "latency": 62,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "188.114.99.175",
+    "latency": 62,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "188.114.96.27",
+    "latency": 62,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.27.196.133",
+    "latency": 63,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.16.92.148",
+    "latency": 63,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.67.69.204",
+    "latency": 63,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "8.6.112.136",
+    "latency": 63,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.17.121.247",
+    "latency": 63,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "104.17.121.1",
+    "latency": 63,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "172.66.147.40",
+    "latency": 63,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
+    "ip": "162.159.193.72",
+    "latency": 64,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-20 02:48:46"
+  },
+  {
+    "colo": "SJC",
     "ip": "104.19.220.117",
-    "latency": 78,
+    "latency": 64,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-19 23:26:56"
+    "time": "2026-12-20 02:48:46"
   },
   {
-    "colo": "IAD",
-    "ip": "104.16.92.190",
-    "latency": 79,
+    "colo": "SJC",
+    "ip": "162.159.243.174",
+    "latency": 64,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "190.93.247.1",
-    "latency": 80,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.17.148.32",
-    "latency": 80,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.92.59",
-    "latency": 82,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "190.93.247.254",
-    "latency": 84,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "172.64.146.205",
-    "latency": 84,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.20.29.172",
-    "latency": 87,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.20.29.11",
-    "latency": 87,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "190.93.245.230",
-    "latency": 87,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "188.114.97.207",
-    "latency": 88,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.27.196.106",
-    "latency": 88,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "172.67.138.115",
-    "latency": 88,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.18.79.108",
-    "latency": 88,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.20.6.215",
-    "latency": 89,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "188.114.96.98",
-    "latency": 91,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "172.67.158.253",
-    "latency": 91,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.20.29.198",
-    "latency": 91,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.140.135",
-    "latency": 92,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.92.11",
-    "latency": 92,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.17.222.100",
-    "latency": 93,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "188.114.98.85",
-    "latency": 93,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.19.220.28",
-    "latency": 93,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.46.53",
-    "latency": 93,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.46.112",
-    "latency": 96,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.193.247",
-    "latency": 97,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "190.93.245.246",
-    "latency": 97,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "172.67.138.147",
-    "latency": 98,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "190.93.245.65",
-    "latency": 98,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.195.121",
-    "latency": 99,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.193.104",
-    "latency": 100,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.46.27",
-    "latency": 100,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "172.64.146.78",
-    "latency": 100,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.140.218",
-    "latency": 101,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-19 23:26:56"
+    "time": "2026-12-20 02:48:46"
   }
 ]
